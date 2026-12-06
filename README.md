@@ -1,6 +1,15 @@
-<h1 align="center">Prestream</h1>
+<p align="center">
+  <img src="./assets/readme/hero.png" width="100%" alt="Prestream: your interview copilot in the Mac notch. macOS 15+, Apple silicon, 100% local.">
+</p>
 
-<p align="center"><i>Interview copilot for Mac &middot; macOS 15+ &middot; Apple silicon &middot; 100% local</i></p>
+<p align="center">
+  <a href="https://github.com/AmineBarh/Prestream/releases/latest"><img src="https://img.shields.io/github/v/release/AmineBarh/Prestream?style=flat-square&color=0a84ff&labelColor=111418" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/macOS-15%2B-0a84ff?style=flat-square&labelColor=111418&logo=apple&logoColor=white" alt="macOS 15 or later">
+  <img src="https://img.shields.io/badge/Apple%20silicon-ready-0a84ff?style=flat-square&labelColor=111418" alt="Apple silicon">
+  <img src="https://img.shields.io/badge/runs-100%25%20locally-0a84ff?style=flat-square&labelColor=111418" alt="Runs 100% locally">
+  <img src="https://img.shields.io/badge/Homebrew-cask-0a84ff?style=flat-square&labelColor=111418&logo=homebrew&logoColor=white" alt="Homebrew cask">
+  <img src="https://img.shields.io/github/downloads/AmineBarh/Prestream/total?style=flat-square&color=0a84ff&labelColor=111418" alt="Downloads">
+</p>
 
 <p align="center">
   <b>A black prompter grows out of your MacBook's notch.</b><br>
@@ -17,17 +26,17 @@
 
 ## How it works
 
-1. **They ask.** Prestream hears the call and your microphone.
-2. **You send.** Stop talking, touch your face, or say a word.
-3. **It answers.** A short answer from your CV, STAR stories and the job description appears in the notch, read word by word.
+<p align="center">
+  <img src="./assets/readme/flow.png" width="100%" alt="Three steps: they ask and Prestream listens; you send the question; the answer appears in the notch.">
+</p>
 
 ## Send a question your way
 
 You choose one in the app.
 
-- **Stop talking**: the answer starts after a short silence you set.
-- **Touch your face**: hold a hand on your chin, mouth, cheek or ear for half a second.
-- **Say a word**: a word you choose.
+<p align="center">
+  <img src="./assets/readme/send.png" width="100%" alt="Three ways to send a question: stop talking, touch your face, or say a word.">
+</p>
 
 The camera for "touch your face" is analysed on your Mac, and no image is saved.
 
