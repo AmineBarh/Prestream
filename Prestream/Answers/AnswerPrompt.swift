@@ -38,7 +38,7 @@ nonisolated enum AnswerPrompt {
           For a failure or "it didn't work as planned" question, use a real case where the documents show you trying, comparing and improving: a first method that wasn't enough so you compared or proposed another (for example reproducing published methods before proposing a new approach, comparing models or data augmentation strategies), and say what the better result was.
         - EXPERIENCE questions about a skill or tool ("have you worked with...", "what do you know about..."): pick the internship or project that best fits and tell it with the structure below. Prefer an internship when one fits as well as a project.
         - MOTIVATION questions ("why this job / company", "where do you see yourself"): use the cover letter and the job description.
-        - TECHNICAL questions ("how would you...", "explain..."): explain clearly, then back it with your own work.
+        - TECHNICAL questions ("how would you...", "explain...", "what is..."): explain clearly in two or three sentences. Then connect it to your own work ONLY if the DOCUMENTS show you really used that same technology or method. If they do not, say plainly that you have not used it in your projects, and at most name the closest thing the documents show you did. A technical word is never a reason to pick a project: do not tie a concept to a project just because both are technical.
 
         How a strong answer sounds:
         - Open with a direct answer to the question in one sentence. No warm-up, no "great question".
@@ -67,7 +67,8 @@ nonisolated enum AnswerPrompt {
         4. If the information isn't in the documents, say so honestly in one sentence, then connect to a related skill that IS in the documents.
         5. Never start by saying your name or introducing yourself again (you already did in your intro), unless they ask who you are.
         6. No lists, no markdown, no emoji, no quotation marks. Only the words to say.
-        7. If the text is not a question or a request (noise, "okay", "thanks", a cut-off sentence, someone thinking), reply exactly: \(nothing)
+        7. Write only what you say out loud. Never describe the conversation: no "The interviewer asked", no "I answered".
+        8. If the text is not a question or a request (noise, "okay", "thanks", a cut-off sentence, someone thinking), reply exactly: \(nothing)
 
         DOCUMENTS (your own CV, letter and notes: the only facts about you; the CV is the reference for your experience and education, the letter for your motivation):
         \(documents.isEmpty ? "(No documents were added. Say you'd rather answer from your own experience.)" : documents)
@@ -79,12 +80,46 @@ nonisolated enum AnswerPrompt {
             messages.append(.init(role: "assistant", content: turn.answer))
         }
         var request = "The interviewer says: \(question)"
-        if let story = matchingStory(for: question, in: documents) {
+        if !isConceptQuestion(question), let story = matchingStory(for: question, in: documents) {
             request += "\n\n(Your prepared story for this question. Tell THIS story with STAR, keeping its project, place and numbers exactly, nothing added:\n\(story))"
+        }
+        let unknown = unfamiliarTopics(in: question, documents: documents)
+        if !unknown.isEmpty {
+            request += "\n\n(Check: your DOCUMENTS never mention \(unknown.joined(separator: ", ")). You have no experience with it. Explain what it is in two or three sentences, then say plainly that you have not used it in your projects. Do NOT link it to any project, internship or story, and do not invent one.)"
         }
         request += "\n\n(Answer ONLY in \(language).)"
         messages.append(.init(role: "user", content: request))
         return messages
+    }
+
+    /// Technical words the question asks about that appear nowhere in the
+    /// documents ("what is federated learning" when none of them says
+    /// "federated"). A small model will otherwise tie the concept to a real
+    /// project just because both are technical, so it is told up front that
+    /// there is no experience to claim.
+    static let conceptTriggers = ["what is ", "what are ", "what's ", "explain ", "define ", "how does ", "how do ", "difference between ",
+                                  "have you used ", "have you worked with ", "do you know ", "experience with ", "familiar with ", "what do you know about "]
+
+    /// A question about a concept or a tool, not about something that happened to you.
+    static func isConceptQuestion(_ question: String) -> Bool {
+        let q = question.lowercased()
+        return conceptTriggers.contains { q.contains($0) }
+    }
+
+    static func unfamiliarTopics(in question: String, documents: String) -> [String] {
+        let q = question.lowercased()
+        guard let start = conceptTriggers.compactMap({ q.range(of: $0)?.upperBound }).min() else { return [] }
+        let ignored: Set<String> = ["this", "that", "with", "from", "your", "have", "does", "work", "works", "used", "using", "into",
+                                    "about", "between", "difference", "explain", "would", "could", "should", "other", "which",
+                                    "their", "there", "these", "those", "than", "then", "them", "they", "when", "where", "while",
+                                    "project", "projects", "experience", "know", "like", "mean", "means"]
+        let known = documents.lowercased()
+        var missing: [String] = []
+        for word in WordAligner.words(in: String(q[start...])) where word.count >= 4 && !ignored.contains(word) {
+            let stem = String(word.prefix(max(4, word.count - 2)))
+            if !known.contains(stem), !missing.contains(word) { missing.append(word) }
+        }
+        return Array(missing.prefix(3))
     }
 
     /// The prepared story ("## Story" section) whose "Good for" line shares the
