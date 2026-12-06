@@ -12,7 +12,8 @@ and recordings in Zoom, Teams and Meet.
 
 )
 
-![How it works: they ask, you send it, the answer appears](<img width="1600" height="620" alt="image" src="https://github.com/user-attachments/assets/53a20417-0e42-4d0e-873d-d762476bcea5" />
+![How it works: they ask, you send it, the answer appears](<img width="1600" height="620" alt="how" src="https://github.com/user-attachments/assets/e5b4e0b8-20ef-4083-a208-dfe726072a2a" />
+
 )
 
 ## Features
