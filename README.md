@@ -8,6 +8,12 @@ Everything runs on your Mac: speech recognition, the language model and your
 documents. Nothing is sent to a server. The notch is hidden from screen sharing
 and recordings in Zoom, Teams and Meet.
 
+![Prestream shows your answer in a notch under the camera](<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/0d5ec9ad-dbe1-496c-9181-05745ae33fbd" />
+)
+
+![How it works: they ask, you send it, the answer appears](<img width="1600" height="620" alt="image" src="https://github.com/user-attachments/assets/53a20417-0e42-4d0e-873d-d762476bcea5" />
+)
+
 ## Features
 
 - **Notch prompter** that follows your voice word by word, and scrolls back if you lose your place.
