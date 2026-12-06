@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="hero" src="https://github.com/user-attachments/assets/f48fb381-d0d4-4d26-8766-7fd56e691323" width="100%" alt="Prestream: your interview copilot in the Mac notch. macOS 15+, Apple silicon, 100% local.">
+  <img alt="prestream-hero" src="https://github.com/user-attachments/assets/cf460d45-2f2e-4356-9f4c-ff3b47cf93db" width="100%" alt="Prestream: your interview copilot in the Mac notch. macOS 15+, Apple silicon, 100% local.">
 </p>
 
 <p align="center">
