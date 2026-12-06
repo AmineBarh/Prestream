@@ -1,25 +1,44 @@
-# Prestream
+<h1 align="center">Prestream</h1>
 
-An interview copilot for Mac. A black prompter grows out of your MacBook's notch,
-reads your intro with you, then listens to the interviewer and shows a short
-answer built from **your** CV, cover letter and the job description.
+<p align="center"><i>Interview copilot for Mac &middot; macOS 15+ &middot; Apple silicon &middot; 100% local</i></p>
 
-Everything runs on your Mac: speech recognition, the language model and your
-documents. Nothing is sent to a server. The notch is hidden from screen sharing
-and recordings in Zoom, Teams and Meet.
+<p align="center">
+  <b>A black prompter grows out of your MacBook's notch.</b><br>
+  It listens to the interviewer and shows a short answer built from <b>your</b> CV, cover letter and the job description.<br>
+  Everything runs on your Mac, and the notch is hidden from screen sharing and recordings.
+</p>
 
-## Features
+<p align="center">
+  <a href="#install">Install</a> &middot;
+  <a href="#set-it-up-5-minutes">Set it up</a> &middot;
+  <a href="#your-star-stories">STAR stories</a> &middot;
+  <a href="#privacy">Privacy</a>
+</p>
+
+## How it works
+
+1. **They ask.** Prestream hears the call and your microphone.
+2. **You send.** Stop talking, touch your face, or say a word.
+3. **It answers.** A short answer from your CV, STAR stories and the job description appears in the notch, read word by word.
+
+## Send a question your way
+
+You choose one in the app.
+
+- **Stop talking**: the answer starts after a short silence you set.
+- **Touch your face**: hold a hand on your chin, mouth, cheek or ear for half a second.
+- **Say a word**: a word you choose.
+
+The camera for "touch your face" is analysed on your Mac, and no image is saved.
+
+## What you get
 
 - **Notch prompter** that follows your voice word by word, and scrolls back if you lose your place.
 - **Hears the call and you**: the interviewer through the call audio, and you through the microphone.
 - **Answers from your documents**: CV, cover letter, anything you add, plus the **job description** (PDF, file or pasted text) so answers fit the role.
-- **STAR method**: for situation questions it tells one of your prepared stories (Situation, Task, Action, Result). A template is below.
+- **STAR method**: for situation questions it tells one of your prepared stories (Situation, Task, Action, Result).
 - **Remembers the interview**: every question and answer is kept, so follow-ups build on what you already said. "Start a Fresh Interview" clears it.
-- **Three ways to send a question**, you choose in the app:
-  - **Stop talking**: the answer starts after a short silence (you set how long).
-  - **Touch your face**: hold a hand on your chin, mouth, cheek or ear for half a second. The camera is analysed on your Mac, and no image is saved.
-  - **Say a word**: a word of your choice.
-- Works in English and French.
+- **English and French.**
 
 ## Requirements
 
