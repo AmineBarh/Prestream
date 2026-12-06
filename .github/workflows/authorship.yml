@@ -1,0 +1,25 @@
+name: Keep attribution
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: LICENSE, NOTICE and authorship are present
+        run: |
+          set -e
+          test -f LICENSE && grep -q "Apache License" LICENSE
+          test -f NOTICE && grep -q "Mohamed Amine Barhoumi" NOTICE
+          test -f Prestream/App/Authorship.swift && grep -q "Mohamed Amine Barhoumi" Prestream/App/Authorship.swift
+          grep -q "Mohamed Amine Barhoumi" Prestream.xcodeproj/project.pbxproj
+      - name: Every Swift file keeps its header
+        run: |
+          missing=$(grep -L "Copyright 2026 Mohamed Amine Barhoumi" $(git ls-files '*.swift') || true)
+          if [ -n "$missing" ]; then echo "Missing copyright header in:"; echo "$missing"; exit 1; fi
+          missing=$(grep -L "SPDX-License-Identifier: Apache-2.0" $(git ls-files '*.swift') || true)
+          if [ -n "$missing" ]; then echo "Missing SPDX line in:"; echo "$missing"; exit 1; fi
