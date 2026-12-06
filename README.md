@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero.png" width="100%" alt="Prestream: your interview copilot in the Mac notch. macOS 15+, Apple silicon, 100% local.">
+  <img alt="hero" src="https://github.com/user-attachments/assets/f48fb381-d0d4-4d26-8766-7fd56e691323" width="100%" alt="Prestream: your interview copilot in the Mac notch. macOS 15+, Apple silicon, 100% local.">
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 ## How it works
 
 <p align="center">
-  <img src="./assets/readme/flow.png" width="100%" alt="Three steps: they ask and Prestream listens; you send the question; the answer appears in the notch.">
+  <img alt="flow" src="https://github.com/user-attachments/assets/84d8121e-8d45-4edc-9966-b6d033c9e415" width="100%" alt="Three steps: they ask and Prestream listens; you send the question; the answer appears in the notch.">
 </p>
 
 ## Send a question your way
@@ -35,7 +35,7 @@
 You choose one in the app.
 
 <p align="center">
-  <img src="./assets/readme/send.png" width="100%" alt="Three ways to send a question: stop talking, touch your face, or say a word.">
+  <img alt="send" src="https://github.com/user-attachments/assets/dae250c3-067b-49b0-8073-788c74bc9d1f" width="100%" alt="Three ways to send a question: stop talking, touch your face, or say a word.">
 </p>
 
 The camera for "touch your face" is analysed on your Mac, and no image is saved.
