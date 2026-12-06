@@ -30,8 +30,11 @@ and recordings in Zoom, Teams and Meet.
 
 ### With Homebrew
 
+Newer versions of Homebrew ask you to trust a third-party tap first (`brew trust`). If your Homebrew doesn't know that command, skip that line.
+
 ```bash
 brew tap AmineBarh/prestream https://github.com/AmineBarh/Prestream
+brew trust AmineBarh/prestream
 brew install --cask prestream
 ```
 
