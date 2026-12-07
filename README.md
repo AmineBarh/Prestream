@@ -9,7 +9,9 @@
   <img src="https://img.shields.io/badge/runs-100%25%20locally-0a84ff?style=flat-square&labelColor=111418" alt="Runs 100% locally">
   <img src="https://img.shields.io/badge/Homebrew-cask-0a84ff?style=flat-square&labelColor=111418&logo=homebrew&logoColor=white" alt="Homebrew cask">
   <img src="https://img.shields.io/github/downloads/AmineBarh/Prestream/total?style=flat-square&color=0a84ff&labelColor=111418" alt="Downloads">
+  <a href="https://www.producthunt.com/products/prestream?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-prestream" target="_blank" rel="noopener noreferrer"><img alt="Prestream - Interview answers in your Mac's notch, 100% local | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1346205&amp;theme=dark&amp;t=1796658200438"></a>
 </p>
+
 
 <p align="center">
   <b>A black prompter grows out of your MacBook's notch.</b><br>
